@@ -1,0 +1,6 @@
+numpy<2.0
+matplotlib
+joblib
+scikit-learn
+opencv-python-headless
+inference-sdk
