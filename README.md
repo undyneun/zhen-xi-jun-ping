@@ -12,6 +12,7 @@
 
 ## 🛠️ 系統架構 (System Architecture)
 ![Architecture1](Docs/architecture1.png)
+![Architecture4](Docs/architecture4.png)
 ![Architecture2](Docs/architecture2.png)
 ![Architecture3](Docs/architecture3.png)
 
